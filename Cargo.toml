@@ -1,0 +1,17 @@
+[package]
+name = "netscope"
+version = "0.1.0"
+edition = "2021"
+description = "A fast, cross-platform terminal UI for monitoring network ports, connections, and services"
+authors = ["Daniel Junior"]
+license = "MIT"
+repository = "https://github.com/ghostface-bz/netscope"
+keywords = ["network", "ports", "monitor", "tui", "terminal"]
+categories = ["command-line-utilities", "network-programming"]
+
+[dependencies]
+ratatui = "0.29"
+crossterm = "0.28"
+sysinfo = "0.33"
+tokio = { version = "1", features = ["full"] }
+anyhow = "1"
